@@ -2,7 +2,7 @@ You might want to add Lexicon pages for your custom agglomeration recipes.
 
 If you are familiar with ModTweaker's [lexicon pages](http://crafttweaker.readthedocs.io/en/latest/#Mods/Modtweaker/Botania/Lexicon/), it's almost the same format.
 
-The class of interest here is `mods.botaniatweaks.AgglomerationPage`. It has one method with two overloads.
+The class of interest here is `mods.botaniatweaks.AgglomerationPage`. It has one method - `add` - with two overloads.
 
 The first three arguments are the exact same as ModTweaker's `addXxxxxPage` methods:
 
