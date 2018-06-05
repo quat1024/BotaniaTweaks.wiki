@@ -28,4 +28,7 @@ coolRecipe.inputs = [<minecraft:stone>, <minecraft:cobblestone>] as IIngredient[
 coolRecipe.output = <minecraft:potato>;
 
 mods.botaniatweaks.AgglomerationPage.add("some.unlocalized.name", "botania.entry.terrasteel", 3, coolRecipe);
+
+mods.botaniatweaks.AgglomerationPage.add("some.other.unlocalized.name", "botania.entry.terrasteel", 3, <minecraft:cake>, [<minecraft:stone>, <minecraft:apple>] as IIngredient[]);
+//This last one doesn't actually work but i think it's a zenscript bug or some shit 
 ```
