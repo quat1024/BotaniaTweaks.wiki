@@ -23,8 +23,8 @@ There's just one method you need to call - `Agglomeration.addRecipe`. This metho
 | `output` | *(required)* | `IItemStack` | The recipe's output. |
 | `inputs` | *(required)* | `IIngredient[]` | The recipe's inputs; the items you put on the plate. |
 | `manaCost` | `500,000` | `int` | How much mana this recipe costs; the default is equivalent to terrasteel. |
-| `color1` | \<TODO fill out\> | `int` | Particle color at the start of the recipe (0xRRGGBB format) |
-| `color2` | \<TODO fill out\> | `int` | Particle color at the end of the recipe (0xRRGGBB format) |
+| `color1` | 0x0000FF | `int` | Particle color at the start of the recipe (0xRRGGBB format) |
+| `color2` | 0x00FF00 | `int` | Particle color at the end of the recipe (0xRRGGBB format) |
 | `center` | `<botania:livingrock>` | `IIngredient` | The blockstate that's directly under the plate. |
 | `edge` | `<minecraft:lapis_block>` | `IIngredient` | The blockstate under the four edges of the plate. |
 | `corner` | `<botania:livingrock>` | `IIngredient` | The blockstate that's at the four corners of the plate. |
@@ -63,8 +63,8 @@ Its constructor is `AgglomerationRecipe.create()`.
 | `output` | `null` | `IItemStack` | The recipe's output. |
 | `inputs` | `null` | `IIngredient[]` | The recipe's inputs. |
 | `manaCost` | `500,000` | `int` | How much mana is consumed. |
-| `color1` | \<TODO once nailed down\> | `int` | Particle color at the start of the recipe (0xRRGGBB format) |
-| `color2` | \<TODO once nailed down\> | `int` | Particle color at the end of the recipe (0xRRGGBB format) |
+| `color1` | 0x0000FF | `int` | Particle color at the start of the recipe (0xRRGGBB format) |
+| `color2` | 0x00FF00 | `int` | Particle color at the end of the recipe (0xRRGGBB format) |
 | `multiblock` | *its own default* | `AgglomerationMultiblock` | This recipe's multiblock, see below |
 
 #### Methods
