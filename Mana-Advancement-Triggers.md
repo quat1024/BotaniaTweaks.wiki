@@ -47,7 +47,7 @@ This is exactly the same as `flower_generated_mana`, but considers mana from all
 
 Some things to keep in mind.
 
-One, I check once every twenty seconds to trigger the advancement. If you generated enough mana but don't have the advancement, just wait up to 20 seconds, you'll get it, promise.
+One, I check once every ten seconds to trigger the advancement. If you generated enough mana but don't have the advancement, just wait up to 10 seconds, you'll get it, promise.
 
 Two, I need a little ASM magic in order to add enough callbacks for this to work. Basically I butcher the onUpdate method of every single generating flower. If it causes crashes, definitely report it to me. Also, since I need to know the class name of each generating flower in order to patch it, I can't support addon generating flowers out of the box. If you want to use an addon-added generating flower, and the addon is free software, please open an issue :dancer: 
 
