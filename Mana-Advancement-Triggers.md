@@ -13,8 +13,10 @@ This trigger becomes true once players have generated a grand total of more than
     "trigger": "botania_tweaks:flower_generated_mana",
     "conditions": {
       "flower": "endoflame",
-      "pools": 0.51
+      "pools": 0.50
     }
+
+For you numerical-mana heathens, this number is multiplied by exactly 1,000,000, and if the amount of mana generated from that flower is greater than or equal to the result of the multiplication, the trigger becomes true.
 
 Valid values for `flower` are:
 
