@@ -6,7 +6,7 @@ I also add two advancement triggers related to this data. Unfortunately there's 
 
 **You must enable `keepManaGenerationStatistics` in the configuration, or else, no statistics will be saved and players will not be able to earn any of these advancements!**
 
-I'm planning one or two more things related to this file. For one, it would be nice to read the file without having to open an NBT editor every time lmao. Sorry about that.
+**And by the way -** you can debug these values, with the `/botaniatweaks-debug-stats` command. It will print everything.
 
 ## flower_generated_mana
 
